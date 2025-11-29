@@ -1,0 +1,155 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f3f4f6;
+  color: #111827;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background: #1f2937;
+  color: white;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header .logo {
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+nav a {
+  color: #e5e7eb;
+  margin-left: 16px;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+nav a:hover {
+  color: #ffffff;
+}
+
+/* KHỐI BÊN PHẢI HEADER: AVATAR + NAV */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* AVATAR USER */
+.avatar-img {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  object-fit: cover;
+  border: 2px solid #e5e7eb;
+}
+
+main {
+  flex: 1;
+  padding: 24px;
+  max-width: 960px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  padding: 24px;
+}
+
+h1, h2 {
+  margin-bottom: 16px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+input, select {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 0.95rem;
+}
+
+button {
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+button.secondary {
+  background: #6b7280;
+}
+
+button:hover {
+  opacity: 0.95;
+}
+
+.footer {
+  background: #111827;
+  color: #9ca3af;
+  text-align: center;
+  padding: 12px;
+  font-size: 0.85rem;
+}
+
+.link {
+  color: #2563eb;
+  cursor: pointer;
+}
+
+.quiz-question {
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* ô đáp án là một label chứa input + text */
+.quiz-option {
+  display: flex;
+  align-items: center;
+  padding: 6px 10px;
+  margin: 4px 0;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  cursor: pointer;
+  gap: 8px;
+  transition: background 0.15s ease,
+              border-color 0.15s ease,
+              color 0.15s ease;
+}
+
+/* radio ở đầu dòng */
+.quiz-option input {
+  margin-right: 4px;
+}
+
+/* highlight đáp án đã chọn */
+.quiz-option input:checked + span {
+  border-radius: 6px;
+  padding: 2px 4px;
+  background: #dbeafe;
+  color: #1e3a8a;
+  font-weight: 600;
+}

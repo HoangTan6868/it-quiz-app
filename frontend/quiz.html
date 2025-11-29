@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>IT Quiz App - Quiz</title>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">IT Quiz App</div>
+
+    <!-- Khối bên phải: avatar + menu -->
+    <div class="header-right">
+      <!-- Avatar sẽ được quiz.js gán src dựa trên settings -->
+      <img
+        id="userAvatar"
+        class="avatar-img"
+        src=""
+        alt="Avatar"
+        style="display:none;"
+      />
+
+      <nav>
+        <a href="./quiz.html">Làm bài</a>
+        <a href="./settings.html">Settings</a>
+        <a href="./admin.html" id="adminLink" style="display:none;">Admin</a>
+        <a href="#" id="logoutLink">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="card">
+      <h1>Bài test kiến thức CNTT</h1>
+      <p id="quizTimer" style="margin-bottom: 10px;"></p>
+      <div id="quizContainer"></div>
+      <button id="submitQuizBtn">Nộp bài</button>
+      <p id="quizResult" style="margin-top: 10px;"></p>
+    </div>
+  </main>
+
+  <div class="footer">
+    © 2025 IT Quiz App
+  </div>
+
+  <script src="./js/common.js"></script>
+  <script src="./js/quiz.js"></script>
+</body>
+</html>

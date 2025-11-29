@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Đặt lại mật khẩu</title>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">IT Quiz App</div>
+  </header>
+
+  <main>
+    <div class="card" style="max-width: 700px; margin: 0 auto;">
+      <h1>Đặt lại mật khẩu</h1>
+
+      <form id="resetForm">
+        <!-- Mã xác nhận (token) -->
+        <input
+          type="text"
+          id="resetToken"
+          placeholder="Mã xác nhận (token)"
+          required
+        />
+
+        <!-- Mật khẩu mới -->
+        <input
+          type="password"
+          id="resetNewPassword"
+          placeholder="Mật khẩu mới"
+          required
+        />
+
+        <!-- Xác nhận mật khẩu mới -->
+        <input
+          type="password"
+          id="resetConfirmPassword"
+          placeholder="Nhập lại mật khẩu mới"
+          required
+        />
+
+        <button type="submit">Đổi mật khẩu</button>
+      </form>
+
+      <!-- Thông báo -->
+      <p id="resetMessage" style="margin-top: 15px;"></p>
+
+      <!-- Nút quay lại trang đăng nhập (ẩn cho đến khi đổi mật khẩu thành công) -->
+      <div id="backToLoginWrapper" style="display:none; margin-top: 8px; text-align:center;">
+        <a href="index.html" class="link">⬅ Quay lại trang đăng nhập</a>
+      </div>
+    </div>
+  </main>
+
+  <div class="footer">
+    © 2025 IT Quiz App
+  </div>
+
+  <script src="./js/common.js"></script>
+  <script src="./js/auth.js"></script>
+</body>
+</html>

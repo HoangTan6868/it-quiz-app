@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>IT Quiz App - Register</title>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">IT Quiz App</div>
+  </header>
+  <main>
+    <div class="card">
+      <h1>Đăng ký</h1>
+      <form id="registerForm">
+        <input type="text" id="regUsername" placeholder="Username" required />
+        <input type="password" id="regPassword" placeholder="Password" required />
+        <input type="password" id="regConfirm" placeholder="Confirm Password" required />
+        <button type="submit">Register</button>
+      </form>
+      <p style="margin-top: 10px; font-size: 0.9rem;">
+        Đã có tài khoản?
+        <a href="./index.html" class="link">Đăng nhập</a>
+      </p>
+      <p id="registerMessage" style="margin-top: 10px; color: #b91c1c;"></p>
+    </div>
+  </main>
+  <div class="footer">
+    © 2025 IT Quiz App
+  </div>
+
+  <script src="./js/common.js"></script>
+  <script src="./js/auth.js"></script>
+</body>
+</html>

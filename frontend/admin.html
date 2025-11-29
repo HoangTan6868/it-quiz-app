@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>IT Quiz App - Admin</title>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">IT Quiz App</div>
+    <nav>
+      <a href="./quiz.html">Làm bài</a>
+      <a href="./settings.html">Settings</a>
+      <a href="./admin.html" id="adminLink">Admin</a>
+      <a href="#" id="logoutLink">Logout</a>
+    </nav>
+  </header>
+  <main>
+    <div class="card">
+      <h1>Quản lý câu hỏi (Admin)</h1>
+      <form id="questionForm">
+        <input type="text" id="qContent" placeholder="Nội dung câu hỏi" required />
+        <select id="qType">
+          <option value="true_false">Đúng / Sai</option>
+          <option value="multiple_choice">4 lựa chọn</option>
+        </select>
+        <div id="mcOptions" style="margin-top: 8px;">
+          <input type="text" id="optA" placeholder="Đáp án A" />
+          <input type="text" id="optB" placeholder="Đáp án B" />
+          <input type="text" id="optC" placeholder="Đáp án C" />
+          <input type="text" id="optD" placeholder="Đáp án D" />
+          <select id="correctOption">
+            <option value="A">Đáp án đúng: A</option>
+            <option value="B">Đáp án đúng: B</option>
+            <option value="C">Đáp án đúng: C</option>
+            <option value="D">Đáp án đúng: D</option>
+          </select>
+        </div>
+        <div id="tfOption" style="margin-top: 8px; display:none;">
+          <select id="correctTF">
+            <option value="true">Đúng</option>
+            <option value="false">Sai</option>
+          </select>
+        </div>
+        <button type="submit">Thêm câu hỏi</button>
+      </form>
+
+      <h2 style="margin-top: 24px;">Danh sách câu hỏi</h2>
+      <div id="questionsList"></div>
+      <p id="adminMessage" style="margin-top: 10px;"></p>
+    </div>
+  </main>
+  <div class="footer">
+    © 2025 IT Quiz App
+  </div>
+
+  <script src="./js/common.js"></script>
+  <script src="./js/admin.js"></script>
+</body>
+</html>

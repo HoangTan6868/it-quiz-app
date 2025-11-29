@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>IT Quiz App - Settings</title>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">IT Quiz App</div>
+    <nav>
+      <a href="./quiz.html">Làm bài</a>
+      <a href="./settings.html">Settings</a>
+      <a href="./admin.html" id="adminLink" style="display:none;">Admin</a>
+      <a href="#" id="logoutLink">Logout</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="card">
+      <h1>Settings</h1>
+
+      <form id="settingsForm">
+        <label>
+          <input type="checkbox" id="bgMusic" />
+          Background music
+        </label>
+
+        <label>
+          <input type="checkbox" id="soundEffects" />
+          Sound effects (đúng/sai)
+        </label>
+
+        <label>
+          <input type="checkbox" id="timerPerQuestion" />
+          Timer mỗi câu hỏi
+        </label>
+
+        <label>
+          Số câu hỏi mỗi lần chơi:
+          <!-- min / max sẽ được JS chỉnh lại theo số câu hỏi thực tế -->
+          <input type="number" id="questionCount" min="1" max="50" />
+        </label>
+
+        <label>
+          Thời gian tổng (giây):
+          <input type="number" id="timerTotal" min="30" max="3600" />
+        </label>
+
+        <label>
+          Avatar:
+          <select id="avatarSelect">
+            <!-- value phải là avatar1 / avatar2 / avatar3
+                 để quiz.js map sang ./assets/avatars/avatarX.png -->
+            <option value="avatar1">Avatar 1</option>
+            <option value="avatar2">Avatar 2</option>
+            <option value="avatar3">Avatar 3</option>
+          </select>
+        </label>
+
+        <button type="submit">Lưu settings</button>
+      </form>
+
+      <p id="settingsMessage" style="margin-top: 10px;"></p>
+    </div>
+  </main>
+
+  <div class="footer">
+    © 2025 IT Quiz App
+  </div>
+
+  <script src="./js/common.js"></script>
+  <script src="./js/settings.js"></script>
+</body>
+</html>
